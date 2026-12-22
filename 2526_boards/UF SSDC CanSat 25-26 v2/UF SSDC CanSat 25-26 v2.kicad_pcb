@@ -122,7 +122,6 @@
 		)
 		(capping no)
 		(filling no)
-		(zone_defaults)
 		(aux_axis_origin 90.4011 134.1036)
 		(grid_origin 90.4011 134.1036)
 		(pcbplotparams
@@ -100346,7 +100345,7 @@
 	(segment
 		(start 138.40458 93.19148)
 		(end 138.40458 90.31928)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "NetDS6_2")
 		(uuid "053cd6b8-b2c6-4a29-b832-ff6071b91d10")
@@ -100354,7 +100353,7 @@
 	(segment
 		(start 134.3257 87.85234)
 		(end 135.71494 89.24158)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "NetDS6_2")
 		(uuid "56a7f5ef-d44a-466f-9863-33cb93ea2993")
@@ -100362,7 +100361,7 @@
 	(segment
 		(start 138.40458 93.19148)
 		(end 138.8039 93.5908)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "NetDS6_2")
 		(uuid "80fe6c03-8b15-4d10-8d68-87ba2cb645de")
@@ -100370,7 +100369,7 @@
 	(segment
 		(start 137.32688 89.24158)
 		(end 138.40458 90.31928)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "NetDS6_2")
 		(uuid "9a5e84c2-4824-4775-ae1f-11dcdea64ef1")
@@ -100378,7 +100377,7 @@
 	(segment
 		(start 135.71494 89.24158)
 		(end 137.32688 89.24158)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "NetDS6_2")
 		(uuid "b985a20f-b67a-473e-b325-2182696d9e6c")
@@ -100494,6 +100493,14 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "0a7ebd92-7e0f-4571-a846-8ef99810fee4")
+	)
+	(segment
+		(start 138.35015 110.64632)
+		(end 141.89744 110.64632)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "0aa0637b-9bd3-4a59-ac64-9c05981a774d")
 	)
 	(segment
 		(start 108.7145 91.5078)
@@ -100630,14 +100637,6 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "137b0e3b-4208-465c-b321-a728ff42020f")
-	)
-	(segment
-		(start 137.00815 112.21886)
-		(end 139.65449 112.21886)
-		(width 0.3)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "13e11fb0-2ca0-4ec9-b8de-1d0b4d0227f4")
 	)
 	(segment
 		(start 169.9609 86.9676)
@@ -101014,14 +101013,6 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "368f8548-a265-42b0-88bc-b557717bcf99")
-	)
-	(segment
-		(start 139.65449 112.21886)
-		(end 141.21673 110.65662)
-		(width 0.3)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "375cf33f-be75-461f-ad5e-c1cc6214a1a1")
 	)
 	(segment
 		(start 138.19304 107.09928)
@@ -101542,14 +101533,6 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "68136d81-1f6c-4b03-a747-4f96a97475ee")
-	)
-	(segment
-		(start 136.82761 112.16886)
-		(end 137.00815 112.16886)
-		(width 0.3)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "6961dc5a-6f72-4346-bc96-fe6e1fd3e78e")
 	)
 	(segment
 		(start 125.4053 127.7282)
@@ -102128,14 +102111,6 @@
 		(uuid "9ca7a57b-895f-42ca-856c-18929c87f466")
 	)
 	(segment
-		(start 141.21673 110.65662)
-		(end 141.37434 110.65662)
-		(width 0.3)
-		(layer "F.Cu")
-		(net "GND")
-		(uuid "9d0e34ef-a319-470c-8473-bfdce84810cd")
-	)
-	(segment
 		(start 144.9011 81.5314)
 		(end 143.823 81.5314)
 		(width 0.5)
@@ -102646,6 +102621,14 @@
 		(layer "F.Cu")
 		(net "GND")
 		(uuid "cda9cc29-6c30-428d-bee8-d1c7236c87bd")
+	)
+	(segment
+		(start 136.82761 112.16886)
+		(end 138.35015 110.64632)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "GND")
+		(uuid "ce6d077d-6604-40d9-8768-ca2f266ca062")
 	)
 	(segment
 		(start 124.4463 83.868392)
@@ -105233,6 +105216,14 @@
 		(uuid "26398d2f-dae4-4a1d-8a62-6def64f4afb9")
 	)
 	(segment
+		(start 141.89744 111.59994)
+		(end 141.89744 111.14644)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "3V3")
+		(uuid "27a6e1b6-28b4-4b6d-aa53-6975d8224f2c")
+	)
+	(segment
 		(start 111.16222 93.83951)
 		(end 112.26703 92.73471)
 		(width 0.1778)
@@ -105465,6 +105456,14 @@
 		(uuid "50a4c50b-58e8-4820-a54d-27b1c8be4051")
 	)
 	(segment
+		(start 141.9011 112.1438)
+		(end 141.9011 111.6036)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "3V3")
+		(uuid "536d1e7f-49ce-489e-81a7-9885bbeba647")
+	)
+	(segment
 		(start 153.268239 114.236461)
 		(end 152.6547 114.85)
 		(width 0.5)
@@ -105479,14 +105478,6 @@
 		(layer "F.Cu")
 		(net "3V3")
 		(uuid "53fff9bc-52b1-4eff-aa98-967ff60650ea")
-	)
-	(segment
-		(start 141.0233 112.75912)
-		(end 141.37434 112.40808)
-		(width 0.3)
-		(layer "F.Cu")
-		(net "3V3")
-		(uuid "56c86f18-3043-4059-9944-b99d5e980d59")
 	)
 	(segment
 		(start 163.5023 89.6536)
@@ -105753,14 +105744,6 @@
 		(uuid "874b36cd-92af-4344-a458-7726f84ae272")
 	)
 	(segment
-		(start 141.37434 112.40808)
-		(end 141.37434 111.15674)
-		(width 0.3)
-		(layer "F.Cu")
-		(net "3V3")
-		(uuid "888a7a67-8142-4b28-a9ed-831cb60258a7")
-	)
-	(segment
 		(start 139.9743 99.7886)
 		(end 141.16254 99.7886)
 		(width 0.3)
@@ -105799,6 +105782,14 @@
 		(layer "F.Cu")
 		(net "3V3")
 		(uuid "92e1d86c-3b25-453f-b581-ea9ec54544cb")
+	)
+	(segment
+		(start 141.0233 113.0216)
+		(end 141.9011 112.1438)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "3V3")
+		(uuid "932352e1-e624-4c80-8ae8-2ae4422244c3")
 	)
 	(segment
 		(start 171.9763 114.799)
@@ -105863,6 +105854,14 @@
 		(layer "F.Cu")
 		(net "3V3")
 		(uuid "9f54afbc-d43b-455c-b143-ed181d379c30")
+	)
+	(segment
+		(start 141.9011 111.6036)
+		(end 141.89744 111.59994)
+		(width 0.3)
+		(layer "F.Cu")
+		(net "3V3")
+		(uuid "a08bb599-9db0-4bea-9941-80c2760a2df6")
 	)
 	(segment
 		(start 107.4953 104.3181)
@@ -106119,14 +106118,6 @@
 		(layer "F.Cu")
 		(net "3V3")
 		(uuid "d2e18952-08da-4162-ae36-c44b764b0262")
-	)
-	(segment
-		(start 141.0233 113.0216)
-		(end 141.0233 112.75912)
-		(width 0.3)
-		(layer "F.Cu")
-		(net "3V3")
-		(uuid "d2f1a7be-fceb-4b65-9d05-0b39d7ac154e")
 	)
 	(segment
 		(start 164.5595 116.7302)
@@ -107775,7 +107766,7 @@
 	(segment
 		(start 124.9451 102.46769)
 		(end 124.9451 98.03255)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "UART.GPS_TX")
 		(uuid "0b836d1b-aaac-41ab-aa21-91bf573ba2f1")
@@ -107783,7 +107774,7 @@
 	(segment
 		(start 98.16474 79.07056)
 		(end 98.8847 78.3506)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "UART.GPS_TX")
 		(uuid "3009da39-b925-4871-85b0-b19269ee0d15")
@@ -107791,7 +107782,7 @@
 	(segment
 		(start 121.00157 112.57031)
 		(end 121.00157 106.41122)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "UART.GPS_TX")
 		(uuid "3a303023-e8de-41b9-8114-f8bb1dfe2e61")
@@ -107799,7 +107790,7 @@
 	(segment
 		(start 98.8847 78.3506)
 		(end 110.5941 78.3506)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "UART.GPS_TX")
 		(uuid "471ed2ce-d671-4191-b5f7-85d7fb9eff87")
@@ -107807,7 +107798,7 @@
 	(segment
 		(start 123.43668 115.00542)
 		(end 131.3872 115.00542)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "UART.GPS_TX")
 		(uuid "50413285-a069-4da8-9597-4e5a0c097d00")
@@ -107823,7 +107814,7 @@
 	(segment
 		(start 110.5941 78.3506)
 		(end 112.7277 80.4842)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "UART.GPS_TX")
 		(uuid "55a0721f-e0ee-4f7b-8b7d-e1c487214db7")
@@ -107831,7 +107822,7 @@
 	(segment
 		(start 117.06832 95.07954)
 		(end 121.99209 95.07954)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "UART.GPS_TX")
 		(uuid "5c343935-e906-4fcf-b5e3-e14e2fe360a5")
@@ -107847,7 +107838,7 @@
 	(segment
 		(start 98.16474 82.2488)
 		(end 98.16474 79.07056)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "UART.GPS_TX")
 		(uuid "6b4323a3-da34-447f-8633-fb3390428dbe")
@@ -107855,7 +107846,7 @@
 	(segment
 		(start 112.77353 90.78474)
 		(end 112.77353 80.53003)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "UART.GPS_TX")
 		(uuid "93725e65-d1fb-42a4-bbed-8003da69daa2")
@@ -107863,7 +107854,7 @@
 	(segment
 		(start 121.99209 95.07954)
 		(end 124.9451 98.03255)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "UART.GPS_TX")
 		(uuid "9424b060-e0a8-487c-8c16-2623dd066eb7")
@@ -107871,7 +107862,7 @@
 	(segment
 		(start 121.00157 112.57031)
 		(end 123.43668 115.00542)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "UART.GPS_TX")
 		(uuid "a18614f2-d08f-4562-af01-4be80173dbb4")
@@ -107879,7 +107870,7 @@
 	(segment
 		(start 112.77353 90.78474)
 		(end 117.06832 95.07954)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "UART.GPS_TX")
 		(uuid "ccfd2959-6077-4ba0-8efa-621e422773ab")
@@ -107887,7 +107878,7 @@
 	(segment
 		(start 121.00157 106.41122)
 		(end 124.9451 102.46769)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "UART.GPS_TX")
 		(uuid "cd98e9b1-5094-44ba-9d29-df33446b17d5")
@@ -107895,7 +107886,7 @@
 	(segment
 		(start 131.3872 115.00542)
 		(end 135.92854 110.46407)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "UART.GPS_TX")
 		(uuid "d542d27a-27d5-4370-a6d0-62313346a23b")
@@ -107903,7 +107894,7 @@
 	(segment
 		(start 135.92854 110.46407)
 		(end 145.70477 110.46407)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "UART.GPS_TX")
 		(uuid "d82276c6-de46-4ef1-9579-d411ff29d808")
@@ -111517,14 +111508,6 @@
 		(uuid "49ae1707-9df3-4755-a66a-6793ce7dceff")
 	)
 	(segment
-		(start 137.5385 90.1228)
-		(end 137.5425 90.1268)
-		(width 0.5)
-		(layer "F.Cu")
-		(net "CC2")
-		(uuid "4d02eae9-9272-4d7c-ba9f-ff338cb12ed3")
-	)
-	(segment
 		(start 137.5425 90.4438)
 		(end 137.5425 90.1268)
 		(width 0.5)
@@ -111597,28 +111580,36 @@
 		(uuid "fa094e1a-dd39-42c8-b90c-790ae93e4266")
 	)
 	(segment
+		(start 137.22751 90.1036)
+		(end 137.5425 90.41859)
+		(width 0.3)
+		(layer "B.Cu")
+		(net "CC2")
+		(uuid "0d74a73a-6578-4eea-92a6-b71f75d8cd07")
+	)
+	(segment
 		(start 132.5651 89.7806)
-		(end 136.90451 89.7806)
+		(end 132.8881 90.1036)
 		(width 0.3)
 		(layer "B.Cu")
 		(net "CC2")
-		(uuid "3b8186f9-2cd4-4c4a-9f58-bf61d9251853")
+		(uuid "1cd8d826-13cd-4078-8845-320b39339d92")
 	)
 	(segment
-		(start 136.90451 89.7806)
-		(end 137.5425 90.41859)
+		(start 137.5425 90.41859)
+		(end 137.5425 90.4438)
 		(width 0.3)
 		(layer "B.Cu")
 		(net "CC2")
-		(uuid "86ec13b2-6ee2-4634-91ff-41ad4d1164fb")
+		(uuid "63e5d2be-ef4f-4c08-9162-d8f13db3dbac")
 	)
 	(segment
-		(start 137.5425 90.4438)
-		(end 137.5425 90.41859)
+		(start 132.8881 90.1036)
+		(end 137.22751 90.1036)
 		(width 0.3)
 		(layer "B.Cu")
 		(net "CC2")
-		(uuid "faf55a3d-c995-4677-a670-6eb11100ab60")
+		(uuid "da7bcead-81bf-4c02-bda0-2505653b4ef1")
 	)
 	(segment
 		(start 114.8867 90.0854)
@@ -114775,7 +114766,7 @@
 	(segment
 		(start 120.20157 105.99684)
 		(end 124.06467 102.13374)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "GPS_WAKE")
 		(uuid "087a57d7-471b-4694-819a-8d3ec99e88e9")
@@ -114783,7 +114774,7 @@
 	(segment
 		(start 143.2618 115.80542)
 		(end 146.8145 112.25272)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "GPS_WAKE")
 		(uuid "1bb3e364-5942-4584-8c04-916fa2b8dd52")
@@ -114791,7 +114782,7 @@
 	(segment
 		(start 99.49922 91.60662)
 		(end 101.38116 91.60662)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "GPS_WAKE")
 		(uuid "361566dd-61ca-4370-b401-4a58d231ba9d")
@@ -114799,7 +114790,7 @@
 	(segment
 		(start 98.5037 90.6111)
 		(end 98.5037 85.4118)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "GPS_WAKE")
 		(uuid "3b10270f-6647-4c4c-bee7-83e36b34efed")
@@ -114807,7 +114798,7 @@
 	(segment
 		(start 120.74042 97.3498)
 		(end 124.06467 100.67405)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "GPS_WAKE")
 		(uuid "4ac56ef8-2057-40b6-b666-7c1c209cfdca")
@@ -114823,7 +114814,7 @@
 	(segment
 		(start 107.12434 97.3498)
 		(end 120.74042 97.3498)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "GPS_WAKE")
 		(uuid "69060d75-0dc7-4c97-a746-46baa29b1433")
@@ -114831,7 +114822,7 @@
 	(segment
 		(start 124.06467 102.13374)
 		(end 124.06467 100.67405)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "GPS_WAKE")
 		(uuid "9bc63c8d-3ddd-4e23-bb06-329887d7de41")
@@ -114839,7 +114830,7 @@
 	(segment
 		(start 123.10531 115.80542)
 		(end 143.2618 115.80542)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "GPS_WAKE")
 		(uuid "c313e819-dd35-4e2f-bd71-46c22dc7884e")
@@ -114847,7 +114838,7 @@
 	(segment
 		(start 120.20157 112.90168)
 		(end 120.20157 105.99684)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "GPS_WAKE")
 		(uuid "d75f5b09-987f-4d2f-8475-f7e3b32ac96e")
@@ -114855,7 +114846,7 @@
 	(segment
 		(start 101.38116 91.60662)
 		(end 107.12434 97.3498)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "GPS_WAKE")
 		(uuid "d9268fdd-7155-4c16-b226-00d030b54c1d")
@@ -114863,7 +114854,7 @@
 	(segment
 		(start 120.20157 112.90168)
 		(end 123.10531 115.80542)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "GPS_WAKE")
 		(uuid "ddea8b3e-5a82-4c17-b42c-69ecd35bd64d")
@@ -114871,7 +114862,7 @@
 	(segment
 		(start 98.5037 90.6111)
 		(end 99.49922 91.60662)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "GPS_WAKE")
 		(uuid "f54d9cd7-0dfe-49eb-9a96-4cf7d4a04de7")
@@ -115395,7 +115386,7 @@
 	(segment
 		(start 120.60157 106.16253)
 		(end 124.46467 102.29943)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "UART.GPS_RX")
 		(uuid "15dc697e-61fd-4884-ae55-f60cfd5cabfd")
@@ -115403,7 +115394,7 @@
 	(segment
 		(start 99.5451 78.884)
 		(end 109.8067 78.884)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "UART.GPS_RX")
 		(uuid "3b02f69d-34d5-412d-ac6f-5965ad7a90a9")
@@ -115411,7 +115402,7 @@
 	(segment
 		(start 120.60157 112.73599)
 		(end 120.60157 106.16253)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "UART.GPS_RX")
 		(uuid "442aa9e8-ca93-4f49-a23c-d396d6046e44")
@@ -115419,7 +115410,7 @@
 	(segment
 		(start 123.271 115.40542)
 		(end 131.55288 115.40542)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "UART.GPS_RX")
 		(uuid "46e715f6-7702-4fdf-8d57-d517738b4219")
@@ -115427,7 +115418,7 @@
 	(segment
 		(start 109.8067 78.884)
 		(end 110.8735 79.9508)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "UART.GPS_RX")
 		(uuid "514382d8-3f67-4191-bd09-8f3b1874eb1d")
@@ -115435,7 +115426,7 @@
 	(segment
 		(start 122.03427 95.6874)
 		(end 124.46467 98.1178)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "UART.GPS_RX")
 		(uuid "5318f141-224e-4cc4-842a-5166eb5038c1")
@@ -115443,7 +115434,7 @@
 	(segment
 		(start 112.3641 90.941)
 		(end 112.3641 81.4414)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "UART.GPS_RX")
 		(uuid "5ce81698-40f3-494a-8ceb-d5d738e257b0")
@@ -115451,7 +115442,7 @@
 	(segment
 		(start 124.46467 102.29943)
 		(end 124.46467 98.1178)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "UART.GPS_RX")
 		(uuid "691c15d4-cdac-47f6-bedc-e94d47bd8d4b")
@@ -115459,7 +115450,7 @@
 	(segment
 		(start 120.60157 112.73599)
 		(end 123.271 115.40542)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "UART.GPS_RX")
 		(uuid "777b6904-e991-4972-8bd8-46c8e3c07d05")
@@ -115467,7 +115458,7 @@
 	(segment
 		(start 98.8339 79.5952)
 		(end 99.5451 78.884)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "UART.GPS_RX")
 		(uuid "7a099eca-1cd6-4e21-b266-f3c743be4c63")
@@ -115475,7 +115466,7 @@
 	(segment
 		(start 112.3641 90.941)
 		(end 117.1105 95.6874)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "UART.GPS_RX")
 		(uuid "955b7584-288b-4b1f-9a0b-a6601b142fb5")
@@ -115483,7 +115474,7 @@
 	(segment
 		(start 98.28778 83.4398)
 		(end 98.8339 82.89368)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "UART.GPS_RX")
 		(uuid "ac8a3935-6735-44df-ad84-a29ffab9550a")
@@ -115491,7 +115482,7 @@
 	(segment
 		(start 110.8735 79.9508)
 		(end 112.3641 81.4414)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "UART.GPS_RX")
 		(uuid "c33584d4-2359-4298-af2b-570b09e86b79")
@@ -115499,7 +115490,7 @@
 	(segment
 		(start 117.1105 95.6874)
 		(end 122.03427 95.6874)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "UART.GPS_RX")
 		(uuid "d2f382e6-71b8-47f6-8c0c-f079da0ca74f")
@@ -115507,7 +115498,7 @@
 	(segment
 		(start 135.84423 111.11407)
 		(end 145.0111 111.11407)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "UART.GPS_RX")
 		(uuid "e5cb8f58-72a0-436d-b27d-75ed6c80b7c7")
@@ -115515,7 +115506,7 @@
 	(segment
 		(start 98.8339 82.89368)
 		(end 98.8339 79.5952)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "UART.GPS_RX")
 		(uuid "f5773c8b-57c6-4ea7-8b0b-f5b3de60e6e8")
@@ -115523,7 +115514,7 @@
 	(segment
 		(start 131.55288 115.40542)
 		(end 135.84423 111.11407)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "UART.GPS_RX")
 		(uuid "faac8960-690a-4518-b427-54d873044198")
@@ -115683,7 +115674,7 @@
 	(segment
 		(start 97.53874 97.81704)
 		(end 120.63714 97.81704)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "GPS_RST")
 		(uuid "02bd1bd0-25c5-42ea-a248-443cbf6d575b")
@@ -115699,7 +115690,7 @@
 	(segment
 		(start 143.42748 116.20542)
 		(end 148.32453 111.30837)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "GPS_RST")
 		(uuid "6e259e34-a998-4e1d-9a7c-a77871f81c3a")
@@ -115707,7 +115698,7 @@
 	(segment
 		(start 119.80157 113.06736)
 		(end 122.93963 116.20542)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "GPS_RST")
 		(uuid "8411ede4-5e6f-468b-b85c-3f7118e5f5fc")
@@ -115715,7 +115706,7 @@
 	(segment
 		(start 123.66467 101.96806)
 		(end 123.66467 100.84457)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "GPS_RST")
 		(uuid "85593274-f13d-4afb-985e-94ab21c04e61")
@@ -115723,7 +115714,7 @@
 	(segment
 		(start 120.63714 97.81704)
 		(end 123.2029 100.3828)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "GPS_RST")
 		(uuid "a888a1db-44b9-4c38-bc4b-9b647eaf0d54")
@@ -115731,7 +115722,7 @@
 	(segment
 		(start 123.20774 100.3828)
 		(end 123.5885 100.76356)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "GPS_RST")
 		(uuid "bc64a05e-05c9-42d8-b0e4-b6f6da8db7c8")
@@ -115747,7 +115738,7 @@
 	(segment
 		(start 119.80157 105.83116)
 		(end 123.66467 101.96806)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "GPS_RST")
 		(uuid "d8e3911c-1f20-40aa-a0da-fb1f2591d9e2")
@@ -115755,7 +115746,7 @@
 	(segment
 		(start 122.93963 116.20542)
 		(end 143.42748 116.20542)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "GPS_RST")
 		(uuid "dbd605d7-10b9-4c60-9dba-9e2562d1b06e")
@@ -115771,7 +115762,7 @@
 	(segment
 		(start 94.0587 94.337)
 		(end 97.53874 97.81704)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "GPS_RST")
 		(uuid "e3544312-7cfe-44e7-894a-2bfa8e4a09e8")
@@ -115787,7 +115778,7 @@
 	(segment
 		(start 119.80157 113.06736)
 		(end 119.80157 105.83116)
-		(width 0.3)
+		(width 0.2)
 		(layer "B.Cu")
 		(net "GPS_RST")
 		(uuid "f93d6f42-868a-4b56-a9ad-f97193e6dbd3")
